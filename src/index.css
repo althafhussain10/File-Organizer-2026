@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Work+Sans:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 97%;
+    --foreground: 220 26% 14%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 26% 14%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 26% 14%;
+
+    --primary: 215 25% 27%;
+    --primary-foreground: 220 20% 97%;
+
+    --secondary: 216 18% 34%;
+    --secondary-foreground: 220 20% 97%;
+
+    --muted: 220 14% 92%;
+    --muted-foreground: 215 14% 46%;
+
+    --accent: 198 40% 40%;
+    --accent-foreground: 220 20% 97%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 220 20% 97%;
+
+    --border: 220 13% 87%;
+    --input: 220 13% 87%;
+    --ring: 215 25% 27%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 220 26% 14%;
+    --sidebar-foreground: 218 11% 75%;
+    --sidebar-primary: 198 40% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 20% 20%;
+    --sidebar-accent-foreground: 218 11% 85%;
+    --sidebar-border: 220 15% 22%;
+    --sidebar-ring: 198 40% 50%;
+
+    --success: 152 60% 40%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --font-heading: 'JetBrains Mono', monospace;
+    --font-body: 'Work Sans', sans-serif;
+
+    --shadow-card: 0 1px 3px 0 hsl(220 26% 14% / 0.06), 0 1px 2px -1px hsl(220 26% 14% / 0.06);
+    --shadow-elevated: 0 4px 6px -1px hsl(220 26% 14% / 0.08), 0 2px 4px -2px hsl(220 26% 14% / 0.06);
+    --shadow-overlay: 0 10px 15px -3px hsl(220 26% 14% / 0.1), 0 4px 6px -4px hsl(220 26% 14% / 0.06);
+  }
+
+  .dark {
+    --background: 220 26% 10%;
+    --foreground: 218 11% 85%;
+
+    --card: 220 26% 14%;
+    --card-foreground: 218 11% 85%;
+
+    --popover: 220 26% 14%;
+    --popover-foreground: 218 11% 85%;
+
+    --primary: 198 40% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 216 18% 24%;
+    --secondary-foreground: 218 11% 85%;
+
+    --muted: 220 15% 18%;
+    --muted-foreground: 215 14% 55%;
+
+    --accent: 198 40% 40%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 218 11% 85%;
+
+    --border: 220 15% 22%;
+    --input: 220 15% 22%;
+    --ring: 198 40% 50%;
+
+    --sidebar-background: 220 26% 8%;
+    --sidebar-foreground: 218 11% 65%;
+    --sidebar-primary: 198 40% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 20% 14%;
+    --sidebar-accent-foreground: 218 11% 75%;
+    --sidebar-border: 220 15% 16%;
+    --sidebar-ring: 198 40% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+@layer components {
+  .dropzone-active {
+    @apply border-2 border-dashed border-accent bg-accent/5;
+  }
+
+  .file-card-hover {
+    @apply transition-all duration-200 hover:shadow-lg hover:-translate-y-0.5;
+  }
+}
